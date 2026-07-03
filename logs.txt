@@ -1,0 +1,15 @@
+2026-07-02 13:00:14,401 - INFO - Cliente Ana creado correctamente
+2026-07-02 13:00:14,439 - INFO - Servicios creados correctamente
+2026-07-02 13:00:14,451 - ERROR - El nombre no puede estar vacio
+2026-07-02 13:00:14,456 - INFO - Programa finalizado
+2026-07-02 13:08:25,160 - INFO - Cliente Ana creado correctamente
+2026-07-02 13:08:25,198 - INFO - Cliente Juan creado correctamente
+2026-07-02 13:08:25,199 - INFO - Servicio sala creado
+2026-07-02 13:08:25,199 - INFO - Servicio equipo creado
+2026-07-02 13:08:25,200 - INFO - Servicio asesoria creado
+2026-07-02 13:08:25,201 - INFO - Reserva sala exitosa
+2026-07-02 13:08:25,204 - INFO - Reserva equipo exitosa
+2026-07-02 13:08:25,209 - ERROR - El nombre no puede estar vacio
+2026-07-02 13:08:25,397 - ERROR - El precio debe ser mayor que 0
+2026-07-02 13:08:25,439 - ERROR - Las horas deben ser mayores que 0
+2026-07-02 13:08:25,522 - INFO - Programa finalizado
